@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.7;
+  color: #2b2b2b;
+  background-color: #f5f6f8;
+  margin: 0;
+}
+
+header, main, section {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+h1 {
+  font-size: 34px;
+  color: #1f3a5f;
+  text-align: center;
+  margin: 20px 0;
+}
+
+h2 {
+  font-size: 26px;
+  color: #1f3a5f;
+  border-bottom: 2px solid #c9d3e0;
+  padding-bottom: 6px;
+  margin-top: 45px;
+}
+
+h3 { font-size: 21px; color: #2f5d8a; margin-top: 30px; }
+h4 { font-size: 18px; color: #2f5d8a; margin-top: 22px; }
+
+p strong { color: #1f3a5f; }
+
+.subtitulos {
+  background: #fff;
+  border-left: 4px solid #2f5d8a;
+  padding: 15px;
+}
+
+.resumen {
+  background: #e8eef6;
+  border-radius: 6px;
+  padding: 10px 14px;
+}
+
+.etiqueta { font-weight: 700; color: #1f3a5f; }
+
+img {
+  display: block;
+  max-width: 100%;
+  margin: 15px auto;
+  border-radius: 6px;
+}
+
+nav {
+  background: #1f3a5f;
+  padding: 12px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+}
+
+nav a { color: #fff; text-decoration: none; font-weight: 600; }
+nav a:hover { text-decoration: underline; }
+
+a { color: #2f5d8a; }
+
+/* ---- Inicio: listas y rúbrica ---- */
+.entradas {
+  list-style: none;
+  padding: 0;
+}
+
+.entradas li {
+  background: #fff;
+  border: 1px solid #d9dee6;
+  border-radius: 6px;
+  padding: 12px 16px;
+  margin-bottom: 10px;
+}
+
+.entradas a { font-weight: 600; }
+
+.entradas span {
+  display: block;
+  font-size: 15px;
+  color: #5a6472;
+}
+
+.rubrica {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.caja {
+  flex: 1;
+  min-width: 220px;
+  background: #fff;
+  border: 1px solid #d9dee6;
+  border-radius: 6px;
+  padding: 15px;
+  text-align: center;
+}
+
+.caja h3 { margin: 5px 0; }
+
+.porcentaje {
+  font-size: 38px;
+  font-weight: 700;
+  color: #2f5d8a;
+  margin: 0;
+}
